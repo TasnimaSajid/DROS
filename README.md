@@ -45,16 +45,6 @@ The graph models 16 real-inspired locations (e.g. Mingora, Bahrain, Kalam, Besha
 
 *Live in-app Graph View — edge labels are travel time in minutes. Blocked roads (via Road Control) disappear from this view automatically.*
 
-<details>
-<summary>Reference diagram (generated from the same edge data, region-colored)</summary>
-
-<p align="center">
-  <img src="assets/screenshots/road-network-graph-diagram.png" alt="DROS road network reference diagram" width="480">
-</p>
-
-Colors group nodes by region — Swat belt, KKH gateway corridor, and Gilgit-Baltistan — generated directly from the edge list in `buildNorthernAreasGraph()` for a clearer, less cluttered read of the same network.
-</details>
-
 ## Application Flow
 
 1. **Title Screen** — intro screen, no backend interaction.
