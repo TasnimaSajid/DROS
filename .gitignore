@@ -1,0 +1,16 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+build/
+bin/
+
+# SFML runtime DLLs (fetch via package manager or SFML SDK instead of committing binaries)
+*.dll
+
+# IDE / OS
+.vs/
+*.suo
+Thumbs.db
+.DS_Store
