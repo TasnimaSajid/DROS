@@ -111,4 +111,4 @@ For full design rationale, architecture diagrams, code snippets, and screenshots
 
 ## License
 
-Add a license of your choice (e.g. MIT) if you intend for others to reuse this code.
+This project is available under the MIT License — feel free to use it for learning or as a starting point for your own disaster response system.
