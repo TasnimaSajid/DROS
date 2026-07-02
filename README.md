@@ -40,7 +40,7 @@ Severity (1–10) is multiplied by 1000 so it always dominates urgency (1–100)
 The graph models 16 real-inspired locations (e.g. Mingora, Bahrain, Kalam, Besham, Dasu, Chilas, Gilgit, Hunza, Sost) connected by weighted, bidirectional edges representing travel time. See `Backend::buildNorthernAreasGraph()` in [`src/DROS.cpp`](src/DROS.cpp).
 
 <p align="center">
-  <img src="assets/screenshots/road-network-graph.png" alt="DROS road network graph" width="520">
+  <img src="assets/screenshots/road-network-graph-diagram.png" alt="DROS road network graph" width="520">
 </p>
 
 *Live in-app Graph View — edge labels are travel time in minutes. Blocked roads (via Road Control) disappear from this view automatically.*
